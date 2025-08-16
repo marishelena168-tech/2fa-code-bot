@@ -1,0 +1,3 @@
+python-telegram-bot==20.3
+pyotp==2.9.0
+httpx==0.24.1
